@@ -1,0 +1,22 @@
+# Stata
+*.log
+*.smcl
+*.stpr
+*.stsem
+
+# Experimental Data (Keeps these off public GitHub)
+data/
+*.dta
+*.csv
+*.xlsx
+
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.env
+
+# OS Trash
+.DS_Store
+Thumbs.db
